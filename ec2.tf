@@ -48,8 +48,7 @@ resource "aws_security_group" "my_security_group" {
 # EC2 Instance
 resource "aws_instance" "my_instance" {
   for_each = tomap({
-    "DevOpsJourneyWithRahul-EC2-1" = "t2.micro",
-    "DevOpsJourneyWithRahul-EC2-2" = "t2.medium",
+    "DevOpsJourneyWithRahul-EC2-1" = "t2.micro"
   }) # Meta Argument
   #   count           = 3                                           # Meta Argument
 
